@@ -4,9 +4,9 @@
 // 1. Konfigurasi Database PostgreSQL
 $host     = "localhost";
 $port     = "5432"; // Port default PostgreSQL
-$dbname   = "sticky_notes_db"; // Nama database yang kamu buat di Langkah 1
+$dbname   = "sticky_notes_db";
 $username = "postgres"; // Username default PostgreSQL
-$password = "123"; // GANTI dengan password master pgAdmin/PostgreSQL kamu!
+$password = "123";
 
 try {
     // 2. Membuat Data Source Name (DSN) untuk PostgreSQL

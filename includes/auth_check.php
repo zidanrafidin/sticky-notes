@@ -11,8 +11,7 @@ if (!isset($_SESSION['user_id'])) {
     // Jika tidak ada, beri pesan error dan tendang kembali ke login
     $_SESSION['error'] = "Anda harus login terlebih dahulu!";
     
-    // Karena file ini akan di-include dari berbagai tempat, 
-    // pastikan arah redirect-nya benar (menggunakan path absolut sederhana dari root web)
+    // Karena file ini akan di-include dari berbagai tempat,
     header("Location: /sticky-notes/auth/login.php");
     exit;
 }
